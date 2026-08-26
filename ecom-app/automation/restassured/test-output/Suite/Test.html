@@ -1,0 +1,240 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>32/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Aug 11 15:42:38 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>5 seconds (5986 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.customerCannotListAdminProducts()'><b>customerCannotListAdminProducts</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: A customer token is rejected with 403 when listing admin products</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.addingMoreThanStockReturnsConflict()'><b>addingMoreThanStockReturnsConflict</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Requesting more quantity than available stock returns 409 OUT_OF_STOCK</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.placingOrderWithEmptyCartFails()'><b>placingOrderWithEmptyCartFails</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: Placing an order with an empty cart is rejected with 400 EMPTY_CART</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.protectedRouteWithInvalidTokenReturns401()'><b>protectedRouteWithInvalidTokenReturns401</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: Calling a protected route with a garbage token returns 401</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.signupCreatesAccountAndReturnsTokens()'><b>signupCreatesAccountAndReturnsTokens</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: A new user can sign up and immediately receives usable auth tokens</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.signupWithDuplicateEmailFails()'><b>signupWithDuplicateEmailFails</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: Signing up with an email that already exists returns 409</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.adminCanListAdminProducts()'><b>adminCanListAdminProducts</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: An admin token can list admin products</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.adminCanAccessAnyOrder()'><b>adminCanAccessAnyOrder</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: An admin can view any customer's order by id</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.removingOnlyItemEmptiesCart()'><b>removingOnlyItemEmptiesCart</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Removing a cart item drops it from the response and the cart becomes empty</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.submittingReviewUpdatesAggregateRating()'><b>submittingReviewUpdatesAggregateRating</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: An authenticated user can submit a review and the product's rating aggregate updates</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.customerCannotAccessAnotherUsersOrder()'><b>customerCannotAccessAnotherUsersOrder</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: A customer cannot fetch another customer's order by id</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.protectedRouteWithoutTokenReturns401()'><b>protectedRouteWithoutTokenReturns401</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: Calling a protected route without a bearer token returns 401</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.sortByPriceAscendingOrdersResults()'><b>sortByPriceAscendingOrdersResults</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Sorting by price ascending returns a monotonically non-decreasing sequence</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.loginWithInvalidPasswordFails()'><b>loginWithInvalidPasswordFails</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: Logging in with a wrong password returns 401 with a clear error code</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.getProductBySlugReturnsFullDetail()'><b>getProductBySlugReturnsFullDetail</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Fetching a product by its slug returns full detail including related products</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.placingOrderSucceedsAndClearsCart()'><b>placingOrderSucceedsAndClearsCart</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: Placing an order with items in the cart succeeds, and the cart is emptied afterward</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.customerCannotCreateProduct()'><b>customerCannotCreateProduct</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: A customer token is rejected with 403 when creating a product</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AuthTests.loginWithValidCredentialsSucceeds()'><b>loginWithValidCredentialsSucceeds</b><br>Test class: com.shopsphere.automation.tests.AuthTests<br>Test method: Logging in with valid seeded credentials returns 200 and tokens</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AuthTests@4c402120</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.adminCanManageProductLifecycle()'><b>adminCanManageProductLifecycle</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: An admin token can create, update and deactivate a product end-to-end</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.placedOrderAppearsInOrderHistory()'><b>placedOrderAppearsInOrderHistory</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: A placed order shows up in the customer's order history</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.updatingQuantityRecalculatesSubtotal()'><b>updatingQuantityRecalculatesSubtotal</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Updating a cart item's quantity recalculates the subtotal</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.addToCartReturnsUpdatedTotals()'><b>addToCartReturnsUpdatedTotals</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Adding a product creates a cart item and returns updated totals</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.listProductsReturnsPaginatedResults()'><b>listProductsReturnsPaginatedResults</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Listing products returns a paginated envelope with items and pagination metadata</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.searchByKeywordFiltersResults()'><b>searchByKeywordFiltersResults</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Searching by keyword only returns products whose title, brand or description matches</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.OrderTests.orderTotalMatchesPricingFormula()'><b>orderTotalMatchesPricingFormula</b><br>Test class: com.shopsphere.automation.tests.OrderTests<br>Test method: Order total equals subtotal + 8% tax + shipping, matching the pricing rules in the backend</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.OrderTests@22ff4249</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.submittingReviewWithoutAuthReturns401()'><b>submittingReviewWithoutAuthReturns401</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Submitting a review without authentication is rejected</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.unauthenticatedRequestToAdminEndpointReturns401()'><b>unauthenticatedRequestToAdminEndpointReturns401</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: Requests to admin endpoints with no token at all return 401, not 403</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.AdminAccessTests.customerCannotUpdateOrderStatus()'><b>customerCannotUpdateOrderStatus</b><br>Test class: com.shopsphere.automation.tests.AdminAccessTests<br>Test method: A customer token is rejected with 403 when updating an order status</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.AdminAccessTests@54d9d12d</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.getProductByUnknownSlugReturns404()'><b>getProductByUnknownSlugReturns404</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Fetching a product with a slug that doesn't exist returns 404</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.addingSameProductTwiceIncrementsQuantity()'><b>addingSameProductTwiceIncrementsQuantity</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Adding the same product twice increments quantity rather than duplicating the line item</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.CartTests.cartRequiresAuthentication()'><b>cartRequiresAuthentication</b><br>Test class: com.shopsphere.automation.tests.CartTests<br>Test method: Cart endpoints require authentication</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.CartTests@6025e1b6</td></tr>
+<tr>
+<td title='com.shopsphere.automation.tests.ProductTests.filterByPriceRangeRespectsBounds()'><b>filterByPriceRangeRespectsBounds</b><br>Test class: com.shopsphere.automation.tests.ProductTests<br>Test method: Filtering by price range only returns products within that range</td>
+<td></td>
+<td>0</td>
+<td>com.shopsphere.automation.tests.ProductTests@2d1ef81a</td></tr>
+</table><p>
+</body>
+</html>
